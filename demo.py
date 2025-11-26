@@ -443,14 +443,14 @@ tuples = (1,2,3,4,4,5,6)
 # index4 = text.find("o", 5, 15)
 # print(f"Index of 'o' between index 5 and 15: {index4}")
 
-list = [1,2,3,4,5]
-list.append(2)
-list.insert(1, 12)
-print(list)
-list.remove(12)
-print(list)
-list.pop(2)
-print(list[::-1])
+# list = [1,2,3,4,5]
+# list.append(2)
+# list.insert(1, 12)
+# print(list)
+# list.remove(12)
+# print(list)
+# list.pop(2)
+# print(list[::-1])
 
 
 # s = """Paragraphs are, are the are is was the was are are not are."""
@@ -553,3 +553,43 @@ print(list[::-1])
 # for i in input:
 #     if i.isalpha():
 #         print(i, end="")
+
+
+s = """he he he was it he he  Write Python 3 code in this online editor and run it."""
+# print(s.find("was"))
+# target = "he"
+
+# stArr = s.split(" ")
+# cnt = 0
+# nth = 3
+
+# for i in range(len(stArr)):
+#     if stArr[i] == target:
+#         cnt+=1
+#         if cnt == nth:
+#             stArr[i] = "is"
+
+# print(" ".join(stArr))
+
+# print(s.count(target))
+# s = s.replace(target, "she")
+
+# i = 0
+# j = len(target)
+# cnt = 0
+# nth = 4
+
+# while j<len(s):
+#     if s[i:j] == target:
+#         cnt += 1
+#         # s = s[:i] + "it" + s[j:] # replace all
+
+#     if cnt == nth:
+#         s = s[:i] + "she" + s[j:] # replace nth
+
+#     i += 1
+#     j += 1
+
+# print(cnt)
+
+# print(s)
